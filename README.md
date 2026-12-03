@@ -6,7 +6,7 @@
 **Plataforma:** [DockerLabs](https://dockerlabs.es/)
 **Fecha:** 2026-12-03
 
-> **Nota de autoría:** La máquina ha sido resuelta por el autor. Este documento se ha redactado y maquetado con ayuda de IA a partir de los comandos, pruebas y capturas propias del autor. No se ha inventado ningún resultado ni comando: todo lo que aparece procede de las evidencias recogidas durante la resolución.
+> **Nota de autoría:** Redacción apoyada en herramientas de IA para claridad y formato; metodología, comandos y resultados son propios.
 
 ---
 
